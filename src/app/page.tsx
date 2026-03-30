@@ -62,7 +62,7 @@ export default function LandingPage() {
           handle: "@khalid",
           testimonial: "Exceptional service and clinical expertise. The team made me feel completely at ease.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/female-patient-sitting-writing-clipboard_107420-73986.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-patient-sitting-writing-clipboard_107420-73986.jpg?_wi=1",
           imageAlt: "luxurious modern dental treatment room",
         },
         {
@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@sarah",
           testimonial: "The best dental experience in Riyadh. Truly professional.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-male-dentist-room-with-medical-equipment-background_613910-15236.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-male-dentist-room-with-medical-equipment-background_613910-15236.jpg?_wi=1",
           imageAlt: "dentist in professional attire clinical setting",
         },
         {
@@ -78,7 +78,7 @@ export default function LandingPage() {
           handle: "@ahmed",
           testimonial: "Transparent pricing and world-class care.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-doctor-uniform-hospital_23-2148733958.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-doctor-uniform-hospital_23-2148733958.jpg?_wi=1",
           imageAlt: "professional dentist portrait male",
         },
         {
@@ -86,7 +86,7 @@ export default function LandingPage() {
           handle: "@layla",
           testimonial: "I finally found a dentist I trust completely.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-standing-with-arms-crossed-clinic_107420-65658.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-standing-with-arms-crossed-clinic_107420-65658.jpg?_wi=1",
           imageAlt: "female dentist portrait high resolution",
         },
         {
@@ -94,7 +94,7 @@ export default function LandingPage() {
           handle: "@omar",
           testimonial: "Highly recommended for all your dental needs in Riyadh.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-doctor-sitting-isolated-grey_651396-917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-doctor-sitting-isolated-grey_651396-917.jpg?_wi=1",
           imageAlt: "dental clinic specialist portrait",
         },
       ]}
@@ -108,7 +108,7 @@ export default function LandingPage() {
           href: "https://wa.me/yournumber",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/female-patient-sitting-writing-clipboard_107420-73986.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/female-patient-sitting-writing-clipboard_107420-73986.jpg?_wi=2"
       imageAlt="Serene dental clinic treatment room"
       mediaAnimation="slide-up"
       avatars={[
@@ -164,7 +164,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Clinical Excellence, Designed for You"
       description="Our clinic integrates international standards with a calm, patient-first approach. From cosmetic enhancements to restorative procedures, we provide comprehensive solutions within a facility built for maximum comfort and sterility."
-      imageSrc="http://img.b2bpic.net/free-photo/handsome-male-dentist-room-with-medical-equipment-background_613910-15236.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/handsome-male-dentist-room-with-medical-equipment-background_613910-15236.jpg?_wi=2"
       imageAlt="Our modern clinical treatment facility"
     />
   </div>
@@ -184,31 +184,31 @@ export default function LandingPage() {
               title: "Dr. Omar",
               subtitle: "Chief Surgeon",
               detail: "15+ years experience in restorative implantology.",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-doctor-uniform-hospital_23-2148733958.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-doctor-uniform-hospital_23-2148733958.jpg?_wi=2",
             },
             {
               id: "d2",
               title: "Dr. Sarah",
               subtitle: "Orthodontic Specialist",
               detail: "Advanced expertise in clear aligner technology.",
-              imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-standing-with-arms-crossed-clinic_107420-65658.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-standing-with-arms-crossed-clinic_107420-65658.jpg?_wi=2",
             },
             {
               id: "d3",
               title: "Dr. Faisal",
               subtitle: "Cosmetic Expert",
               detail: "Renowned for smile transformations.",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-doctor-sitting-isolated-grey_651396-917.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-doctor-sitting-isolated-grey_651396-917.jpg?_wi=2",
             },
             {
               id: "d4",
               title: "Dr. Hana",
               subtitle: "Periodontics Lead",
               detail: "Specialist in gum health and complex care.",
-              imageSrc: "http://img.b2bpic.net/free-photo/professional-medical-development-scientist-laboratory_482257-10502.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/professional-medical-development-scientist-laboratory_482257-10502.jpg?_wi=1",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/professional-medical-development-scientist-laboratory_482257-10502.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/professional-medical-development-scientist-laboratory_482257-10502.jpg?_wi=2",
           imageAlt: "cosmetic dentist portrait professional",
         },
       ]}
@@ -252,7 +252,7 @@ export default function LandingPage() {
           quote: "The most professional dental team in the city.",
           name: "Amira H.",
           role: "Marketing Head",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-adult-working-social-integration-workspace_23-2149341144.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-adult-working-social-integration-workspace_23-2149341144.jpg?_wi=1",
         },
         {
           id: "t5",
@@ -260,7 +260,7 @@ export default function LandingPage() {
           quote: "I was nervous initially, but the staff was so gentle.",
           name: "Yousef A.",
           role: "Entrepreneur",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-adult-working-social-integration-workspace_23-2149341144.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-adult-working-social-integration-workspace_23-2149341144.jpg?_wi=2",
         },
       ]}
       title="Trusted by Riyadh Professionals"
