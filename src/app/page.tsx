@@ -76,7 +76,7 @@ export default function LandingPage() {
             groups={[
               {
                 id: "group-1",                groupTitle: "Clinical Leadership",                members: [
-                  { id: "d1", title: "Dr. Omar", subtitle: "Chief Surgeon", detail: "15+ years experience in restorative implantology.", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-doctor-uniform-hospital_23-2148733958.jpg?_wi=2" },
+                  { id: "d1", title: "Dr. Omar", subtitle: "Chief Surgeon", detail: "15+ years experience in restorative implantology.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BgLljfbQhHwJP4wryoQqPcYKfy/image-1774909938932-8ef43b85.png" },
                   { id: "d2", title: "Dr. Sarah", subtitle: "Orthodontic Specialist", detail: "Advanced expertise in clear aligner technology.", imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-standing-with-arms-crossed-clinic_107420-65658.jpg?_wi=2" },
                   { id: "d3", title: "Dr. Faisal", subtitle: "Cosmetic Expert", detail: "Renowned for smile transformations.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-doctor-sitting-isolated-grey_651396-917.jpg?_wi=2" },
                   { id: "d4", title: "Dr. Hana", subtitle: "Periodontics Lead", detail: "Specialist in gum health and complex care.", imageSrc: "http://img.b2bpic.net/free-photo/professional-medical-development-scientist-laboratory_482257-10502.jpg" }
